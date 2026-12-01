@@ -1,7 +1,6 @@
 # Zomato-Exploratory-Data-Analysis-Project-using-Python
 
-# Zomato Exploratory Data Analysis (EDA)
-
+## Zomato Exploratory Data Analysis (EDA)
 ## Project Overview
 This project explores a Zomato restaurant dataset using Python to analyze restaurant categories, customer votes, ratings, online ordering, table booking, and approximate cost for two people. Data analysis and visualization techniques were used to identify patterns and insights across restaurant records.
 
